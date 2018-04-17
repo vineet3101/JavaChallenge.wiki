@@ -33,11 +33,11 @@ added private final Logger log = LoggerFactory.getLogger(AccountsController.clas
 
 5. Added method updateAccount and transfer in AccountsRepositoryInMemory.java
 -----------------------------------------
-**conclusion:**
+**Conclusion:**
 Added the functionality to transfer money between accounts, with the provided details like accountFromId, accountToId, amount.
 Taken care of 
-* the amount should be positive,
-* once the amount is succesfully transfered, notification is being sent to both the account holders.
+* The amount should be positive,
+* Once the amount is succesfully transfered, notification is being sent to both the account holders.
 
 
 
